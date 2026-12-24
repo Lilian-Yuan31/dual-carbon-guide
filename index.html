@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>双碳知识科普</title><link rel="stylesheet" href="style.css">
+<header><div><a class="brand" href="#home"><svg width="36" height="36" viewBox="0 0 36 36"><rect width="36" height="36" rx="11" fill="#046654"/><path fill="#cef576" d="M17 28Q5 28 5 13Q17 13 17 28M18 23Q15 7 31 6Q31 23 18 23"/><path stroke="#046654" stroke-width="2" d="M16 26L26 12"/></svg>双碳知识科普</a><nav aria-label="底部导航"><a href="#home">首页</a><a href="#dict">词典</a><a href="#policy">政策</a><a href="#lab">互动</a><a href="#start">新手入门</a></nav></div></header>
+<main>
+<section id="home">
+<div class="hero"><div class="copy"><b class="eyebrow">双碳知识科普</b>
+<h1>碳达峰与<span>碳中和</span></h1>
+<p>查阅双碳术语和政策，通过用电示例了解碳排放的计算方法。</p>
+<form id="lookup"><input type="search" aria-label="全站词典搜索" placeholder="搜概念、缩写或生活场景" required><button>查词典</button></form><div id="quick">大家在搜　<button>碳中和</button><button>绿电</button><button>CBAM</button></div></div></div>
+<div class="heading"><h2>从你的角色出发</h2><button id="clearRole">查看全部内容 ↗</button></div><div id="roles"></div><div id="path" aria-live="polite"></div>
+<h2>双碳服务全景</h2><div id="services"></div></section>
+<section id="dict" hidden><h1>白话词典</h1><p id="coverage"></p><form id="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input id="q" type="search" aria-label="搜索词典" placeholder="搜概念、缩写或生活场景"><button>搜索</button></form>
+<div id="hot">大家在搜　<button>碳中和</button><button>绿电</button><button>CBAM</button></div>
+<div class="picker"></div><h2>按主题浏览 <small id="count" aria-live="polite"></small></h2><div id="cats" class="tabs"></div><div class="grid" id="cards"></div><button id="more">查看更多 ↓</button>
+</section>
+<section id="policy" hidden><h1>政策解读</h1><p>先选地域和专题，再查适用对象与时间。本页按官方原文整理，不实时更新。原文核对截至 2026-12-24，人工复核状态见各条目。</p><div class="picker"></div><div class="tabs" id="regions"></div><div id="subjects" class="tabs" aria-label="政策专题"></div><p id="lawCount" aria-live="polite"></p><div id="laws"></div></section>
+<section id="lab" hidden><h1>互动沙盘</h1><div id="tools"></div><div id="scenes"><div class="picker"></div><div id="experiments"></div><div id="house"><h2>家里的用电沙盘</h2><p>少开一会儿，或把用电挪到低价时段，结果有什么不同？试着拖动滑块。</p>
+<div class="tabs" id="examples"><button>客厅空调</button><button>书房照明</button><button>洗衣机</button></div>
+<div class="split"><article><b id="device"></b>
+<label>原来每天用多久？<output></output><input type="range" min="0.5" max="12" step=".5"></label>
+<label>现在每天用多久？<output></output><input type="range" min="0" max="12" step=".5"></label>
+<label>现在有多少用电挪到低价时段？<output></output><input type="range" min="0" max="100" step="5"></label>
+<button id="reset">重置本例 ↺</button></article><article class="result" aria-live="polite" id="result"></article></div>
+<details open><summary>怎么算的？查看假设和限制</summary><p id="math"></p><p>示意模型 v1 · 2026-12-24。所有功率、价格和因子均为自设教学数据。假设原来全用高价电（0.8 元/度），低价电 0.4 元/度。电费＝各时段用电量分别乘电价后相加。两个时段都按每度 0.5 千克 CO₂ 计算，所以只换时间能省钱，估算排放不变。</p><p>只比较单台设备 30 天购电对应的发电排放。忽略制造、待机、温控波动和阶梯电价。真实电网因子会变化，低价时段未必低碳。独立示例，仅在本机计算，不作正式核算、收益承诺或政策判断。</p></details></div><div id="model" hidden></div></div><div id="classic" hidden></div></section>
+<section id="start" hidden><h1>第一次听说双碳？</h1><p>想象一座城市，每年都要算一笔排放账。先看这笔账什么时候开始往下走，再看剩下的排放怎样平衡。</p>
+<div class="split"><article><b>2030 年前 · 力争碳达峰</b><p>中国希望二氧化碳年排放量在这个时间前达到峰值，随后总体下降。就像先让水龙头流得越来越慢，水池里原有的水还在。</p></article><article><b>2060 年前 · 努力争取碳中和</b><p>先尽量关小水龙头，再让排水量与剩下的进水量相当。森林等碳汇可以帮助移除部分二氧化碳，但能吸收的量有限。</p></article></div>
+<p><a href="https://www.ndrc.gov.cn/xxgk/jd/jd/202110/t20211024_1300727.html" target="_blank" rel="noopener">国家发展改革委 · 双碳目标解读 ↗</a></p>
+<h2>双碳服务能帮我做什么？</h2>
+<details open><summary>在家里，读懂电费单</summary><p>先分清度数和价格，再比较节能与错峰的效果。比如洗衣机晚点开，账单可能更低，耗电却没有变。<a href="#lab">试试用电沙盘 →</a></p></details>
+<details><summary>买东西，看懂包装上的碳标签</summary><p>先看是每件还是每公斤，再看算到出厂还是用完回收。两个标签用的范围不同，数字就不能直接比。<a href="#dict">查生命周期评价 →</a></p></details>
+<details><summary>在学校或单位，找出排放来自哪里</summary><p>排放盘查会把锅炉燃料、外购电和采购运输分开整理。找到大头后，才能判断先修锅炉、换灯还是减少浪费。涉及法定义务时还要核对行业和名单。<a href="#policy">看政策适用范围 →</a></p></details><h2 id="compare">四类环境权益速查</h2><div id="rights" class="split"></div><h2 id="questions">常见误区</h2><div id="faq"></div></section>
+<footer>双碳知识科普　·　公众科普版　 /　政策与示例仅供学习
+<div>© 2026 Lilian 版权所有，允许非商业转发，需署名，不能篡改。</div>
+</footer></main>
+<dialog><button id="close" aria-label="关闭">×</button><div id="detail"></div></dialog>
+<script src="words.js"></script><script src="policies.js"></script><script src="extra.js"></script><script src="roles.js"></script><script src="dictionary.js"></script><script src="policy-topics.js"></script><script src="app.js"></script><script src="guide.js"></script><script src="classic.js"></script></html>
